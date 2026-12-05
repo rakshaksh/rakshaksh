@@ -19,10 +19,12 @@ Welcome to my GitHub profile! I enjoy building innovative software solutions, ex
 ## 🛠️ Tech Stack
 
 ### Languages
+<div>
+  <img src=" https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+</div>
 
-<img src=" https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black
-https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white
 
 ### Frontend
 https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
